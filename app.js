@@ -14,15 +14,11 @@ const INVITE_CONFIG = {
   youtubeVideoId: '8mYeTuzBQr4',
   youtubeStartSeconds: 18,
   shareMessage: [
-    'Namaste 🙏',
+    'Hello! 🙏',
     '',
-    'The Anandani Family warmly invites you to our Griha Pravesh & Housewarming!',
+    'We cordially invite you along with your family to celebrate the Griha Pravesh & Housewarming of our new home! 🏡✨',
     '',
-    '📅 3rd Jan, Sunday · 1:00 PM',
-    '🍽️ Ceremony followed by lunch at 1:00 PM onwards',
-    '📍 Pride Enclave, Floor 1, Near Jhulelal Park, Jaripatka, Nagpur, 440014',
-    '',
-    'View invitation:'
+    '💌 View e-invite:'
   ].join('\n')
 };
 
